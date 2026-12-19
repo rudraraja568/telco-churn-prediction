@@ -43,6 +43,6 @@ Move month-to-month customers to annual contracts, strengthen onboarding in the 
 - Expected-impact figures in the recommendations are planning assumptions, not measured results.
 
 ## Files
-- `report/` – full project report (PDF)
-- `slides/` – presentation
-- `data/` – Excel workbook with model results, ROC data and recommendations
+- `CUSTOMER_CHURN_PREDICTION_REPORT_01.pdf` – full project report
+- `Churn_Prediction_Report.pptx` – presentation
+- `Telco_Churn_Analysis.xlsx` – Excel workbook with model results, ROC data and recommendations
