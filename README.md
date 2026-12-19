@@ -46,4 +46,3 @@ Move month-to-month customers to annual contracts, strengthen onboarding in the 
 - `report/` – full project report (PDF)
 - `slides/` – presentation
 - `data/` – Excel workbook with model results, ROC data and recommendations
-- Colab notebook: *(add your Colab link here)*
